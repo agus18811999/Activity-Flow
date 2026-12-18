@@ -1,4 +1,6 @@
-/* ActivityFlow — edit only the public project settings below.
+/* ActivityFlow Operations Studio — retain your EXISTING firebase settings and appsScriptUrl.
+ * For an existing deployment, add the six new entries to COLLECTIONS; do not replace your actual credentials with ISI_ placeholders.
+ * Edit only the public project settings below.
  * Never add Admin SDK credentials, database secrets or OAuth client secrets here. */
 export const CONFIG = Object.freeze({
   appName: 'ActivityFlow', version: '1.0.0',
@@ -16,7 +18,7 @@ export const CONFIG = Object.freeze({
   maxRows: 400, timeoutMs: 20000,
   firebaseVersion: '11.10.0'
 });
-export const COLLECTIONS = Object.freeze(['profile','settings','activities','activityCategories','activityTemplates','activityHistory','calendarEvents','projects','milestones','goals','objectives','keyResults','kpis','documents','folders','attachments','trackingSessions','focusSessions','activeTimer','habits','habitLogs','reminders','notifications','reports']);
+export const COLLECTIONS = Object.freeze(['profile','settings','activities','activityCategories','activityTemplates','activityHistory','calendarEvents','projects','milestones','goals','objectives','keyResults','kpis','documents','folders','attachments','trackingSessions','focusSessions','activeTimer','habits','habitLogs','reminders','notifications','reports','workflowTemplates','followUps','decisions','blockers','resources','resourceGroups']);
 export const configured = /^https:\/\//.test(CONFIG.firebase.databaseURL) && !JSON.stringify(CONFIG.firebase).includes('ISI_');
 let sdkPromise;
 export async function initFirebase(){
